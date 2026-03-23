@@ -1,6 +1,6 @@
 # Hi, I'm Onyinye
 
-I'm a Cloud & DevOps Engineering trainee with a strong foundation in Linux, AWS,
+I'm a Cloud & DevOps Engineering with a strong foundation in Linux, AWS,
 and cybersecurity. I’m focused on building secure, scalable, and automated cloud
 infrastructure using modern DevOps tools and practices.
 
